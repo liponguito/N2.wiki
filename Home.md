@@ -23,9 +23,9 @@ Data|Autor|Descrição
 ## Diagramas de Sequência Solicita Afiliação fluxo alternativo passo 8 Dados Inválidos ou não Informados
 ![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%208.png)
 ## Diagramas de Sequência Solicita Afiliação fluxo alternativo passo 11 Candidato Não Aceita Diretrizes
-![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%211.png)
+![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%2011.png)
 ## Diagramas de Sequência Solicita Afiliação fluxo alternativo passo 15 Candidato não acessa Link de Validação no Prazo
-![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%208.png)
+![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%2015.png)
 
 
 
