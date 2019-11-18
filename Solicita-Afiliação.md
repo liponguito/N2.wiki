@@ -24,3 +24,5 @@
 ![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%2011.png)
 ## Diagramas de Sequência Solicita Afiliação fluxo alternativo passo 15 Candidato não acessa Link de Validação no Prazo
 ![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%2015.png)
+## Diagramas de Projetos Solicita Afiliação 
+![](https://github.com/liponguito/N2/blob/master/Diagrama%20de%20Sequ%C3%AAncia%20Solicita%20afilia%C3%A7%C3%A3o%20alternativo%20passo%2015.png)
